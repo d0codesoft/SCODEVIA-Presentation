@@ -1,6 +1,6 @@
 # AI-ready ERP: розробка конфігурацій за допомогою ШІ
 
-[← До презентації](../README.md)
+[← До презентації](../README.md) · **Українська** · [English](en/ai-development.md)
 
 ![AI-ready архітектура](../assets/ai-workflow.svg)
 

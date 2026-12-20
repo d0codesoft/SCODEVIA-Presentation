@@ -1,6 +1,6 @@
 # Мультиконфігураційна архітектура
 
-[← До презентації](../README.md)
+[← До презентації](../README.md) · **Українська** · [English](en/multiconfiguration.md)
 
 ![Наявна основа та цільова мультиконфігураційність](../assets/multiconfiguration.svg)
 
