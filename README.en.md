@@ -122,18 +122,6 @@ Select an infobase (top row) to open its home page (bottom row).
 | ![Infobase selection in the light theme](assets/screenshots/client-infobases-light.png) | ![Infobase selection in the dark theme](assets/screenshots/client-infobases-dark.png) |
 | ![Client home page in the light theme](assets/screenshots/client-home-light.png) | ![Client home page in the dark theme](assets/screenshots/client-home-dark.png) |
 
-### Designer: visual form development
-
-![Sales form editor with element tree, attributes and property inspector](assets/screenshots/sales-designer.webp)
-
-*Metadata-driven document form design: element tree, bindings, typed properties and preview.*
-
-### Client: data and business logic
-
-![Sales form in Client with document lines and recalculated amount](assets/screenshots/sales-client-recalculated.png)
-
-*A test sales document with tabular lines, quantity editing, discounts and a recalculated total.*
-
 [Explore the screenshots and the Sales walkthrough](docs/en/demo.md) · [StockDemo test configuration](https://github.com/d0codesoft/StockDemo)
 
 ## Development status

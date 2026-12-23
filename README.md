@@ -122,18 +122,6 @@ SCODEVIA створюється з урахуванням поступової �
 | ![Вибір інформаційної бази у світлій темі](assets/screenshots/client-infobases-light.png) | ![Вибір інформаційної бази в темній темі](assets/screenshots/client-infobases-dark.png) |
 | ![Головна сторінка Client у світлій темі](assets/screenshots/client-home-light.png) | ![Головна сторінка Client у темній темі](assets/screenshots/client-home-dark.png) |
 
-### Designer: візуальна розробка форми
-
-![Редактор форми Sales з деревом елементів, атрибутами та інспектором властивостей](assets/screenshots/sales-designer.webp)
-
-*Побудова форми документа за метаданими: дерево елементів, прив’язки, типізовані властивості й попередній перегляд.*
-
-### Client: робота з даними та бізнес-логікою
-
-![Форма Sales у клієнті: рядки документа та перерахована сума](assets/screenshots/sales-client-recalculated.png)
-
-*Тестовий документ продажу з табличною частиною, редагуванням кількості, знижками й перерахованою сумою.*
-
 [Переглянути екрани та приклад роботи з формою Sales](docs/demo.md) · [Тестова конфігурація StockDemo](https://github.com/d0codesoft/StockDemo)
 
 ## Стан розробки
