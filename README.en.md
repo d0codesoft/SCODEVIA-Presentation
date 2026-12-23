@@ -107,6 +107,21 @@ The platform has its own BSL compiler and runtime, as well as tools for importin
 
 ## Real prototype screens
 
+### Designer and the BSL editor
+
+![Designer with the document tree, BSL editor and AI Assistant panel](assets/screenshots/designer-bsl-module.png)
+
+*The document module shows a query for material balances. The configuration tree and AI Assistant panel flank the editor.*
+
+### Client in light and dark themes
+
+Select an infobase (top row) to open its home page (bottom row).
+
+| Light theme | Dark theme |
+| --- | --- |
+| ![Infobase selection in the light theme](assets/screenshots/client-infobases-light.png) | ![Infobase selection in the dark theme](assets/screenshots/client-infobases-dark.png) |
+| ![Client home page in the light theme](assets/screenshots/client-home-light.png) | ![Client home page in the dark theme](assets/screenshots/client-home-dark.png) |
+
 ### Designer: visual form development
 
 ![Sales form editor with element tree, attributes and property inspector](assets/screenshots/sales-designer.webp)
@@ -119,7 +134,7 @@ The platform has its own BSL compiler and runtime, as well as tools for importin
 
 *A test sales document with tabular lines, quantity editing, discounts and a recalculated total.*
 
-These are actual prototype screenshots from 13 December 2026, not marketing mockups. More screens and scenarios: [product demonstration](docs/en/demo.md). Public test configuration: [StockDemo](https://github.com/d0codesoft/StockDemo).
+[Explore the screenshots and the Sales walkthrough](docs/en/demo.md) · [StockDemo test configuration](https://github.com/d0codesoft/StockDemo)
 
 ## Development status
 
